@@ -1,0 +1,5 @@
+client:
+  logging:
+    enabled: true
+    log-headers: true
+    log-body: true
